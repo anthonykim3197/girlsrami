@@ -10,8 +10,7 @@ database_id = "bceccfdc-28da-4862-8e0c-b51309572a1f"
 [[d1_databases]]
 binding = "ORDERS"
 database_name = "girlsrami-orders"
-# Replace with the new D1 id before deployment.
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "75d8e4d2-572d-478a-ab48-aafcc6f1a4ae"
 migrations_dir = "orders/migrations"
 
 # Preview checks use local debug mode; do not mix preview traffic into production.

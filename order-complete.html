@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>주문 결과 | 걸스라미</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="checkout.css">
+</head>
+<body data-page="order-complete">
+<div id="site-header"></div>
+<main class="wrap checkout receipt">
+  <div class="eyebrow">Order</div>
+  <h1 class="h2" id="outcome" role="status">결제 확인 중</h1>
+  <section>
+    <p id="reference"></p>
+    <p id="paid-total"></p>
+    <p id="message"></p>
+    <button id="retry" class="btn btn-light" hidden>결제 상태 다시 확인</button>
+    <p><a href="guide.html#shipping">배송 안내</a> · <a href="guide.html#contact">주문 문의</a> · <a href="shop.html">쇼핑 계속하기</a></p>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="module" src="checkout.js"></script>
+</body></html>

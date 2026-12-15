@@ -3,7 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob: data: https:; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co wss://*.supabase.co https://girlsrami-chat.clever-insight.vip; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; script-src-elem 'self' https://static.cloudflareinsights.com https://cdn.portone.io; frame-src 'self' https://checkout-service.prod.iamport.co https://payment-bridge.prod.iamport.co https://*.inicis.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob: data: https:; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co wss://*.supabase.co https://girlsrami-chat.clever-insight.vip https://cdn.portone.io https://service.iamport.kr https://*.prod.iamport.co; object-src 'none'; base-uri 'self'; form-action 'self' https://*.prod.iamport.co https://*.inicis.com; frame-ancestors 'none'
 
 /config.json
   Cache-Control: no-store

@@ -4,3 +4,4 @@ dist/
 *.secret
 test-results/
 .wrangler/
+.dev.vars*

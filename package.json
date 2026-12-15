@@ -7,6 +7,14 @@
     "test:admin": "node --test tests/admin-inventory.test.mjs tests/admin-catalog.test.mjs",
     "test:storefront": "node --test --test-concurrency=1 tests/catalog-media-coverage.test.mjs tests/catalog-presentation.test.mjs tests/personal-fitting-removal.test.mjs tests/rm401-media-coverage.test.mjs tests/smartstore-review-data.test.mjs tests/standard-detail-image-layout.test.mjs tests/standard-detail-reviews.test.mjs tests/standard-detail-sprites.test.mjs tests/storefront-seo.test.mjs tests/storefront-first-paint.test.mjs tests/navigation-stability.test.mjs tests/standard-detail-interactions.test.mjs tests/catalog-content-consistency.test.mjs tests/photo-privacy.test.mjs",
     "test:analytics": "node --test tests/analytics-server.test.mjs tests/analytics-client.test.mjs",
-    "test:links": "node --test tests/shopping-links.test.mjs"
+    "test:links": "node --test tests/shopping-links.test.mjs",
+    "test:checkout": "node --test tests/checkout.test.mjs",
+    "test:checkout-browser": "node tests/checkout-browser.mjs"
+  },
+  "dependencies": {
+    "@portone/server-sdk": "0.20.4"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
   }
 }

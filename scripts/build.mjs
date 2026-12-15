@@ -1,3 +1,4 @@
+import {shipping} from '../checkout-config.js';
 import {mkdir,copyFile,readdir,rm,readFile,writeFile,stat} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import vm from 'node:vm';
@@ -23,6 +24,16 @@ for(const file of ['upcoming-catalog.js','look-previews.js','smartstore-reviews.
 const GR=dataContext.GR, presentation=dataContext.window.GRStandardDetail;
 const upcomingProducts=GR.UPCOMING_PRODUCTS, upcomingDetails=dataContext.window.GR_UPCOMING_DETAIL;
 const catalogById=new Map(GR.PRODUCTS.map(product=>[product.id,product]));
+// The checkout renders data.js, while Pages Functions bundle the approved sale manifest.
+for (const p of seo.products) {
+  const item=catalogById.get(p.id);
+  const sizes=item?.sizePending ? [] : item?.sizes.map(s=>s.label || s);
+  if (!item || item.status!=='active' || p.price!==item.price || p.stock!==item.stock ||
+      JSON.stringify(item.colors)!==JSON.stringify(p.colors) ||
+      JSON.stringify(sizes)!==JSON.stringify(p.sizes.map(s=>s.label))) {
+    throw new Error(`Checkout catalog mismatch: ${p.id}`);
+  }
+}
 if (!Array.isArray(upcomingProducts) || !upcomingDetails || Object.keys(upcomingDetails).length!==upcomingProducts.length) {
   throw new Error('Upcoming detail manifest must match the upcoming catalog.');
 }
@@ -98,6 +109,10 @@ for(const name of await readdir(root)) {
     await copyFile(new URL(name,root),new URL(name,out));
   }
 }
+const guidePath=new URL('guide.html',out);
+const guide=await readFile(guidePath,'utf8');
+await writeFile(guidePath,guide.replace(/<!-- shipping-policy -->.*?<!-- \/shipping-policy -->/,
+  `${GR.fmt(shipping.fee)} (상품 합계 ${GR.fmt(shipping.freeFrom)} 이상 무료)`));
 await mkdir(new URL('fonts/',out),{recursive:true});
 for(const name of ['GirlsramiSans-Regular.woff2','GirlsramiSans-Bold.woff2','LICENSE.txt','LICENSE_OFL.txt','source-receipt.json']) {
   await copyFile(new URL(`fonts/${name}`,root),new URL(`fonts/${name}`,out));
@@ -150,8 +165,8 @@ const sitemapPages=['','shop.html','story.html','guide.html',...seo.products.map
 const sitemap=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPages.map(path=>`  <url><loc>${xmlEscape(siteUrl+path)}</loc><lastmod>${seo.lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 await writeFile(new URL('sitemap.xml',out),sitemap);
 
-// Version dynamically imported admin modules from the leaves upward.
-for (const [name, dependency] of [['admin-product-editor.js','image-privacy.js'],['member.js','image-privacy.js'],['admin-product-editor.js','admin-inventory.js'],['admin-product-editor.js','admin-catalog.js'],['member.js','admin-product-editor.js']]) {
+// Version module dependencies from the leaves upward.
+for (const [name, dependency] of [['member.js','checkout-cart.js'],['checkout.js','checkout-cart.js'],['checkout.js','checkout-config.js'],['admin-product-editor.js','image-privacy.js'],['member.js','image-privacy.js'],['admin-product-editor.js','admin-inventory.js'],['admin-product-editor.js','admin-catalog.js'],['member.js','admin-product-editor.js']]) {
   const depHash = createHash('sha256').update(await readFile(new URL(dependency,out))).digest('hex').slice(0,12);
   const path = new URL(name,out);
   const source = await readFile(path,'utf8');

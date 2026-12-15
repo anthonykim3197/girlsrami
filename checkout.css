@@ -1,0 +1,22 @@
+.checkout{max-width:1040px;padding-block:48px 80px}
+.checkout [hidden]{display:none}
+.checkout a{text-decoration:underline;text-underline-offset:3px}
+.checkout h1,.checkout p,.checkout label{margin-block:12px;display:block}
+.checkout h2{font-size:19px;margin-bottom:16px}
+.checkout section{padding:clamp(16px,3vw,30px);margin-top:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.checkout input:not([type=checkbox]){display:block;width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line-2);border-radius:6px;background:white;margin-top:5px}
+.checkout input[type=checkbox]{accent-color:var(--accent-2);vertical-align:middle;width:18px;height:18px}
+.checkout .line{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-block:8px}
+.checkout .line label{flex:0 0 76px}
+.checkout dl{display:grid;grid-template-columns:auto auto;gap:12px}
+.checkout dd{text-align:right}
+.checkout dl :nth-last-child(-n+2){font-size:17px;font-weight:700;border-top:1px solid var(--line);padding-top:14px}
+.checkout .summary{font-size:14px}
+.checkout #pay{margin-top:12px;min-height:54px;font-size:17px}
+.checkout button:disabled{opacity:.6;cursor:default}
+.checkout #result{color:var(--accent-2)}
+.checkout.receipt{max-width:660px;overflow-wrap:anywhere}
+@media(min-width:820px){
+  #order:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) 346px;align-items:start;gap:24px}
+  .checkout .summary{position:sticky;top:96px}
+}

@@ -3,4 +3,4 @@ export const shipping = Object.freeze({ fee: 3000, freeFrom: 50000 });
 export const shippingFor = subtotal => subtotal >= shipping.freeFrom ? 0 : shipping.fee;
 
 // 포트원 V2 공개 식별자만 입력. API 및 웹훅 시크릿은 Pages Secrets 전용.
-export const channel = Object.freeze({ storeId: '', channelKey: '' });
+export const channel = Object.freeze({ storeId: 'store-d6fc1bc0-957d-469a-88f3-bfcd29f31019', channelKey: 'channel-key-55da70b9-63c4-446f-8cfa-023146429ee7' });

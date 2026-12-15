@@ -351,7 +351,7 @@
           <div><h5>BRAND</h5><ul><li><a href="story.html">브랜드 이야기</a></li><li><a href="story.html#principles">만드는 원칙</a></li><li><a href="guide.html#size">사이즈 가이드</a></li></ul></div>
           <div><h5>HELP</h5><ul><li><a href="guide.html#shipping">배송 · 교환 · 반품</a></li><li><a href="guide.html#faq">자주 묻는 질문</a></li><li><a href="${GR.TALK_URL}" target="_blank" rel="noopener">톡톡 상담</a></li></ul></div>
         </div>
-        <div class="legal">상호 대박이할머니 (브랜드 걸스라미) · 대표 신명숙 · 원산지 국산 · 결제와 주문 관리는 네이버 스마트스토어에서 진행됩니다.<br><a href="privacy.html">개인정보 처리 안내</a> · <a href="terms.html">회원 이용약관</a> · <a href="admin.html">걸스라미 관리</a><br>© ${year} GIRLSRAMI. All rights reserved.</div>
+        <div class="legal">상호 대박이할머니 (브랜드 걸스라미) · 대표 신명숙 · 사업자등록번호 213-06-36765 · 통신판매업 신고 제2022-경기광주-2215호<br>사업장 경기도 광주시 초월읍 현산로 119, 201동 3층 303호 (도평우림2단지아파트) · 대표전화 010-9773-8616 · 원산지 국산<br><a href="privacy.html">개인정보 처리 안내</a> · <a href="terms.html">회원 이용약관</a> · <a href="admin.html">걸스라미 관리</a><br>© ${year} GIRLSRAMI. All rights reserved.</div>
         <div class="disclaimer">상품의 현재 판매 옵션·가격·재고·배송 조건은 연결된 스마트스토어 상품 페이지에서 확인해 주세요.${pageKey === 'product' && window.GR_DETAIL ? '' : ' 모델 착용 이미지는 AI로 제작한 스타일링 참고 이미지입니다. 실제 상품의 색상과 핏은 실물 사진과 상품 정보를 함께 확인해 주세요.'}</div>
       </div></div>
       <div class="toast" id="toast"></div>`;

@@ -3352,7 +3352,7 @@ GR.PRODUCTS = [
     "desc": "흰 티와 데님 위에 툭 걸치면, 익숙한 옷차림에도 니트의 포근한 분위기가 더해져요. 여유 있게 내려오는 어깨선과 넓은 V넥. 셔츠 깃을 살짝 꺼내 단정하게 입거나, 미디 스커트와 함께 편안한 주말 코디로 즐겨보세요.",
     "line": "basic",
     "name": "오버핏 V넥 니트",
-    "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
+    "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
     "price": 23900,
     "sizes": [
       {
@@ -3445,10 +3445,10 @@ GR.PRODUCTS = [
     "styleCode": "JO23",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -3456,7 +3456,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -3464,7 +3464,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -3472,7 +3472,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -3480,7 +3480,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -3488,7 +3488,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -3496,7 +3496,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -3504,7 +3504,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 V넥 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -3527,44 +3527,44 @@ GR.PRODUCTS = [
       "defaultColor": "그레이",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -3578,16 +3578,16 @@ GR.PRODUCTS = [
               "아이보리 스니커즈"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -3601,16 +3601,16 @@ GR.PRODUCTS = [
               "골드 스터드 이어링"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -3624,16 +3624,16 @@ GR.PRODUCTS = [
               "골드 후프 이어링"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -3645,20 +3645,20 @@ GR.PRODUCTS = [
               "골드 코인 펜던트"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/jo23-oversized-vneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -3705,7 +3705,7 @@ GR.PRODUCTS = [
     "desc": "보트넥이 목선을 넓게 보여 주고, 여유 있게 내려오는 소매가 전체 실루엣을 완성해요. 아이보리 데님과 스니커즈로 산뜻하게 입거나, 네이비 슬랙스와 로퍼를 더해 출근 코디로 이어 보세요.",
     "line": "basic",
     "name": "오버핏 보트넥 니트",
-    "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
+    "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
     "price": 23900,
     "sizes": [
       {
@@ -3798,10 +3798,10 @@ GR.PRODUCTS = [
     "styleCode": "JO24",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -3809,7 +3809,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -3817,7 +3817,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -3825,7 +3825,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -3833,7 +3833,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -3841,7 +3841,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -3849,7 +3849,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -3857,7 +3857,7 @@ GR.PRODUCTS = [
         "alt": "오버핏 보트넥 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -3880,44 +3880,44 @@ GR.PRODUCTS = [
       "defaultColor": "보라",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -3931,16 +3931,16 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -3952,16 +3952,16 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -3974,16 +3974,16 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -3995,20 +3995,20 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/jo24-oversized-boatneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -4055,7 +4055,7 @@ GR.PRODUCTS = [
     "desc": "라운드넥에서 소매로 이어지는 래글런 선이 단정한 인상을 만들어요. 데님에는 스니커즈를, 슬랙스나 미디스커트에는 플랫을 더해 평일과 주말 코디를 오갈 수 있어요.",
     "line": "basic",
     "name": "래글런 라운드 니트",
-    "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
+    "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
     "price": 22900,
     "sizes": [
       {
@@ -4147,10 +4147,10 @@ GR.PRODUCTS = [
     "styleCode": "JO31",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -4158,7 +4158,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -4166,7 +4166,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -4174,7 +4174,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -4182,7 +4182,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -4190,7 +4190,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -4198,7 +4198,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -4206,7 +4206,7 @@ GR.PRODUCTS = [
         "alt": "래글런 라운드 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -4229,44 +4229,44 @@ GR.PRODUCTS = [
       "defaultColor": "그레이",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -4280,16 +4280,16 @@ GR.PRODUCTS = [
               "아이보리 스니커즈"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -4301,16 +4301,16 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -4323,16 +4323,16 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -4344,20 +4344,20 @@ GR.PRODUCTS = [
               "얇은 펜던트 목걸이"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/jo31-raglan-roundneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -4400,7 +4400,7 @@ GR.PRODUCTS = [
     "desc": "깊은 V넥 사이로 목티와 셔츠, 스트라이프 이너가 각기 다른 분위기를 보여 줘요. 라이트 워시 데님에는 가볍게, 블랙 슬랙스나 미디스커트에는 차분하게 맞춰 보세요.",
     "line": "basic",
     "name": "래글런 V넥 니트",
-    "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+    "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
     "price": 23900,
     "sizes": [
       {
@@ -4492,10 +4492,10 @@ GR.PRODUCTS = [
     "styleCode": "JO32",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -4503,7 +4503,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -4511,7 +4511,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -4519,7 +4519,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -4527,7 +4527,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -4535,7 +4535,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -4543,7 +4543,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -4551,7 +4551,7 @@ GR.PRODUCTS = [
         "alt": "래글런 V넥 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -4574,44 +4574,44 @@ GR.PRODUCTS = [
       "defaultColor": "차콜",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -4627,16 +4627,16 @@ GR.PRODUCTS = [
               "실버 스터드 이어링"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -4651,16 +4651,16 @@ GR.PRODUCTS = [
               "미니멀 워치"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -4674,16 +4674,16 @@ GR.PRODUCTS = [
               "네이비 스카프"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -4697,20 +4697,20 @@ GR.PRODUCTS = [
               "다크브라운 숄더백"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/jo32-raglan-vneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -4753,7 +4753,7 @@ GR.PRODUCTS = [
     "desc": "두 개의 중앙 다이아와 양옆 케이블 짜임이 단순한 이너 위에서도 또렷하게 보여요. 라운드 티에는 데님을, 셔츠에는 슬랙스나 코듀로이 팬츠를 맞춰 서로 다른 분위기로 입어 보세요.",
     "line": "basic",
     "name": "케이블 V넥 베스트",
-    "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
+    "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
     "price": 19900,
     "sizes": [
       {
@@ -4844,10 +4844,10 @@ GR.PRODUCTS = [
     "styleCode": "RM542",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -4855,7 +4855,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -4863,7 +4863,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -4871,7 +4871,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -4879,7 +4879,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -4887,7 +4887,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -4895,7 +4895,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -4903,7 +4903,7 @@ GR.PRODUCTS = [
         "alt": "케이블 V넥 베스트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -4926,44 +4926,44 @@ GR.PRODUCTS = [
       "defaultColor": "연밤",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -4979,16 +4979,16 @@ GR.PRODUCTS = [
               "웜브라운 크로스백"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -5003,16 +5003,16 @@ GR.PRODUCTS = [
               "미니멀 워치"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -5026,16 +5026,16 @@ GR.PRODUCTS = [
               "다크브라운 벨트"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -5050,20 +5050,20 @@ GR.PRODUCTS = [
               "실버 이어링"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/rm542-cable-vneck-vest/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -5102,7 +5102,7 @@ GR.PRODUCTS = [
     "desc": "군더더기 없는 V넥 몸판과 골지 마감이 이너와 하의를 자연스럽게 이어 줘요. 데님과 스니커즈로 가볍게 입거나, 차콜 슬랙스와 미디스커트에 플랫을 더해 차분하게 즐겨 보세요.",
     "line": "basic",
     "name": "기본 V넥 니트",
-    "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
+    "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
     "price": 20900,
     "sizes": [
       {
@@ -5194,10 +5194,10 @@ GR.PRODUCTS = [
     "styleCode": "RM543",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -5205,7 +5205,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -5213,7 +5213,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -5221,7 +5221,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -5229,7 +5229,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -5237,7 +5237,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -5245,7 +5245,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -5253,7 +5253,7 @@ GR.PRODUCTS = [
         "alt": "기본 V넥 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -5276,44 +5276,44 @@ GR.PRODUCTS = [
       "defaultColor": "브라운",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -5329,16 +5329,16 @@ GR.PRODUCTS = [
               "실버 스터드 이어링"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -5353,16 +5353,16 @@ GR.PRODUCTS = [
               "미니멀 워치"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -5376,16 +5376,16 @@ GR.PRODUCTS = [
               "아이보리 스카프"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -5399,20 +5399,20 @@ GR.PRODUCTS = [
               "블랙 숄더백"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/rm543-basic-vneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -5455,7 +5455,7 @@ GR.PRODUCTS = [
     "desc": "어깨를 살짝 덮는 캡소매와 짧은 몸판이 코디를 간결하게 정리해 줘요. 스트레이트 데님에는 스니커즈를, 슬랙스나 미디스커트에는 로퍼와 플랫을 더해 보세요.",
     "line": "basic",
     "name": "라운드 캡소매 니트",
-    "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
+    "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
     "price": 17900,
     "sizes": [
       {
@@ -5548,10 +5548,10 @@ GR.PRODUCTS = [
     "styleCode": "RM567",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -5559,7 +5559,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -5567,7 +5567,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -5575,7 +5575,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -5583,7 +5583,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -5591,7 +5591,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -5599,7 +5599,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -5607,7 +5607,7 @@ GR.PRODUCTS = [
         "alt": "라운드 캡소매 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -5630,44 +5630,44 @@ GR.PRODUCTS = [
       "defaultColor": "연핑크",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -5681,16 +5681,16 @@ GR.PRODUCTS = [
               "small stud earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -5702,16 +5702,16 @@ GR.PRODUCTS = [
               "slim black watch"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -5724,16 +5724,16 @@ GR.PRODUCTS = [
               "stud earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -5745,20 +5745,20 @@ GR.PRODUCTS = [
               "tiny earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/rm567-round-cap-sleeve-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -5805,7 +5805,7 @@ GR.PRODUCTS = [
     "desc": "V넥부터 소매와 몸판까지 이어지는 하찌 조직이 코디의 중심이 돼요. 아이보리 팬츠로 밝게 대비하거나, 차콜 슬랙스와 미디스커트로 색을 낮춰 입어 보세요.",
     "line": "basic",
     "name": "하찌 V넥 니트",
-    "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
+    "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
     "price": 21900,
     "sizes": [
       {
@@ -5898,10 +5898,10 @@ GR.PRODUCTS = [
     "styleCode": "RM576",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -5909,7 +5909,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -5917,7 +5917,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -5925,7 +5925,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -5933,7 +5933,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -5941,7 +5941,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -5949,7 +5949,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -5957,7 +5957,7 @@ GR.PRODUCTS = [
         "alt": "하찌 V넥 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -5980,44 +5980,44 @@ GR.PRODUCTS = [
       "defaultColor": "곤색",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -6031,16 +6031,16 @@ GR.PRODUCTS = [
               "tiny silver stud earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -6052,16 +6052,16 @@ GR.PRODUCTS = [
               "small structured black handbag"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -6073,16 +6073,16 @@ GR.PRODUCTS = [
               "slim brown leather watch"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -6094,20 +6094,20 @@ GR.PRODUCTS = [
               "tiny silver earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/rm576-ribbed-vneck-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -6154,7 +6154,7 @@ GR.PRODUCTS = [
     "desc": "앞과 뒤에 깊게 놓인 V넥이 크루넥 이너를 자연스럽게 드러내요. 진청 데님과 스니커즈로 가볍게 입거나, 블랙 슬랙스와 차콜 미디스커트에 플랫을 맞춰 보세요.",
     "line": "basic",
     "name": "앞뒤 V넥 오버핏 니트",
-    "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
+    "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
     "price": 23900,
     "sizes": [
       {
@@ -6247,10 +6247,10 @@ GR.PRODUCTS = [
     "styleCode": "RM582",
     "newRelease": true,
     "releasedAt": "2026-10-16",
-    "catalogImage": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/000.jpg",
         "angle": 0,
         "width": 2992,
         "height": 2992,
@@ -6258,7 +6258,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 0도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/045.jpg",
         "angle": 45,
         "width": 2992,
         "height": 2992,
@@ -6266,7 +6266,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 45도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/090.jpg",
         "angle": 90,
         "width": 2992,
         "height": 2992,
@@ -6274,7 +6274,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 90도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/135.jpg",
         "angle": 135,
         "width": 2992,
         "height": 2992,
@@ -6282,7 +6282,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 135도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/180.jpg",
         "angle": 180,
         "width": 2992,
         "height": 2992,
@@ -6290,7 +6290,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 180도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/225.jpg",
         "angle": 225,
         "width": 2992,
         "height": 2992,
@@ -6298,7 +6298,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 225도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/270.jpg",
         "angle": 270,
         "width": 2992,
         "height": 2992,
@@ -6306,7 +6306,7 @@ GR.PRODUCTS = [
         "alt": "앞뒤 V넥 오버핏 니트 촬영 샘플 270도"
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/originals/315.jpg",
         "angle": 315,
         "width": 2992,
         "height": 2992,
@@ -6329,44 +6329,44 @@ GR.PRODUCTS = [
       "defaultColor": "아이보리",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp"
         }
       },
       "editorial": {
@@ -6380,16 +6380,16 @@ GR.PRODUCTS = [
               "small stud earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
-              "검정": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp",
-              "카키": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp",
-              "보라": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-A.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-A.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-A.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-A.webp"
             }
           },
           {
@@ -6401,16 +6401,16 @@ GR.PRODUCTS = [
               "small structured black handbag"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-B.webp",
-              "검정": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-B.webp",
-              "카키": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-B.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-B.webp",
-              "보라": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-B.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-B.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-B.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-B.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-B.webp"
             }
           },
           {
@@ -6422,16 +6422,16 @@ GR.PRODUCTS = [
               "slim watch"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-C.webp",
-              "검정": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-C.webp",
-              "카키": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-C.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-C.webp",
-              "보라": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-C.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-C.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-C.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-C.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-C.webp"
             }
           },
           {
@@ -6443,20 +6443,20 @@ GR.PRODUCTS = [
               "tiny stud earrings"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-D.webp",
-              "검정": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-D.webp",
-              "카키": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-D.webp",
-              "곤색": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-D.webp",
-              "보라": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-D.webp",
-              "연밤": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/ivory-D.webp",
+              "검정": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/black-D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/brown-D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightpink-D.webp",
+              "카키": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/khaki-D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/charcoal-D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/navy-D.webp",
+              "보라": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/purple-D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/lightbrown-D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/looks/gray-D.webp"
             }
           }
         ],
-        "colorStory": "https://girlslami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/color-palette.webp",
+        "colorStory": "https://girlsrami.com/assets/detail/rm582-front-back-vneck-oversized-knit/launch-20261016/color-palette.webp",
         "measurements": [
           {
             "label": "총장",
@@ -6604,24 +6604,24 @@ GR.PRODUCTS = [
     "badges": [
       "NEW"
     ],
-    "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
-    "catalogImage": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
+    "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
+    "catalogImage": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
     "photoVerified": true,
     "photoColor": "아이보리",
     "photoSampleOnly": false,
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
         "angle": 0,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-045.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-045.jpg",
         "angle": 45,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-315.jpg",
+        "url": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-315.jpg",
         "angle": 315,
         "verified": true
       }
@@ -6649,48 +6649,48 @@ GR.PRODUCTS = [
       "defaultColor": "아이보리",
       "colors": {
         "아이보리": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp"
         },
         "오트밀": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
         },
         "검정": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp"
         },
         "연핑크": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp"
         },
         "카키": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp"
         },
         "곤색": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp"
         },
         "보라": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp"
         },
         "연밤": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
+          "image": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
         }
       },
       "editorial": {
@@ -6704,17 +6704,17 @@ GR.PRODUCTS = [
               "스니커즈"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp",
-              "오트밀": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
-              "검정": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp",
-              "카키": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp",
-              "보라": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/A.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/A.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/A.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/A.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
             }
           },
           {
@@ -6726,17 +6726,17 @@ GR.PRODUCTS = [
               "검정 로퍼"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/B.webp",
-              "오트밀": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/B.webp",
-              "검정": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/B.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/B.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/B.webp",
-              "카키": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/B.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/B.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/B.webp",
-              "보라": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/B.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/B.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/B.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/B.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/B.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/B.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/B.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/B.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/B.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/B.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/B.webp"
             }
           },
           {
@@ -6748,17 +6748,17 @@ GR.PRODUCTS = [
               "검정 로퍼"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/C.webp",
-              "오트밀": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/C.webp",
-              "검정": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/C.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/C.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/C.webp",
-              "카키": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/C.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/C.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/C.webp",
-              "보라": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/C.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/C.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/C.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/C.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/C.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/C.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/C.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/C.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/C.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/C.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/C.webp"
             }
           },
           {
@@ -6770,17 +6770,17 @@ GR.PRODUCTS = [
               "짙은 플랫 슈즈"
             ],
             "images": {
-              "아이보리": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/D.webp",
-              "오트밀": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/D.webp",
-              "검정": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/D.webp",
-              "브라운": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/D.webp",
-              "연핑크": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/D.webp",
-              "카키": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/D.webp",
-              "차콜": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/D.webp",
-              "곤색": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/D.webp",
-              "보라": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/D.webp",
-              "연밤": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/D.webp",
-              "그레이": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/D.webp"
+              "아이보리": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/D.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/OATMEAL/D.webp",
+              "검정": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BLACK/D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/BROWN/D.webp",
+              "연핑크": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTPINK/D.webp",
+              "카키": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/KHAKI/D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/CHARCOAL/D.webp",
+              "곤색": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/NAVY/D.webp",
+              "보라": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/PURPLE/D.webp",
+              "연밤": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/LIGHTBROWN/D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated-poses-v2/looks/GRAY/D.webp"
             }
           }
         ]
@@ -6820,7 +6820,7 @@ GR.PRODUCTS = [
         }
       ],
       "measurementUnit": "cm",
-      "colorStory": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated/colorboard-v1.webp"
+      "colorStory": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/generated/colorboard-v1.webp"
     },
     "catalogSizes": [
       {
@@ -6831,7 +6831,7 @@ GR.PRODUCTS = [
         "reason": "Source explicitly names 가슴넓이 and 총기장; FREE/cm owner-confirmed, source numbers unchanged."
       }
     ],
-    "realImage": "https://girlslami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
+    "realImage": "https://girlsrami.com/assets/detail/jo27-round-puff-cardigan/registration-20261104/angle-000.jpg",
     "smartstore": "https://smartstore.naver.com/girlsrami/products/13852622642",
     "releasedAt": "2026-11-05"
   },
@@ -6907,49 +6907,49 @@ GR.PRODUCTS = [
     "badges": [
       "NEW"
     ],
-    "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
-    "catalogImage": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
+    "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
+    "catalogImage": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
     "photoVerified": true,
     "photoColor": "와인",
     "photoSampleOnly": false,
     "detailImages": [
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
         "angle": 0,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-045.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-045.jpg",
         "angle": 45,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-090.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-090.jpg",
         "angle": 90,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-135.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-135.jpg",
         "angle": 135,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-180.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-180.jpg",
         "angle": 180,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-225.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-225.jpg",
         "angle": 225,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-270.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-270.jpg",
         "angle": 270,
         "verified": true
       },
       {
-        "url": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-315.jpg",
+        "url": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-315.jpg",
         "angle": 315,
         "verified": true
       }
@@ -6977,24 +6977,24 @@ GR.PRODUCTS = [
       "defaultColor": "와인",
       "colors": {
         "와인": {
-          "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp"
         },
         "브라운": {
-          "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp"
         },
         "차콜": {
-          "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp"
         },
         "그레이": {
-          "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp"
         },
         "오트밀": {
-          "image": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
-          "fullBody": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
+          "image": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp",
+          "fullBody": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
         }
       },
       "editorial": {
@@ -7008,11 +7008,11 @@ GR.PRODUCTS = [
               "화이트 스니커즈"
             ],
             "images": {
-              "와인": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
-              "오트밀": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
+              "와인": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/A.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/A.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/A.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/A.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/A.webp"
             }
           },
           {
@@ -7024,11 +7024,11 @@ GR.PRODUCTS = [
               "블랙 로퍼"
             ],
             "images": {
-              "와인": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/B.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/B.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/B.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/B.webp",
-              "오트밀": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/B.webp"
+              "와인": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/B.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/B.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/B.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/B.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/B.webp"
             }
           },
           {
@@ -7039,11 +7039,11 @@ GR.PRODUCTS = [
               "블랙 로퍼"
             ],
             "images": {
-              "와인": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/C.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/C.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/C.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/C.webp",
-              "오트밀": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/C.webp"
+              "와인": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/C.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/C.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/C.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/C.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/C.webp"
             }
           },
           {
@@ -7055,11 +7055,11 @@ GR.PRODUCTS = [
               "블랙 로퍼"
             ],
             "images": {
-              "와인": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/D.webp",
-              "브라운": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/D.webp",
-              "차콜": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/D.webp",
-              "그레이": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/D.webp",
-              "오트밀": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/D.webp"
+              "와인": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/D.webp",
+              "브라운": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/BROWN/D.webp",
+              "차콜": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/CHARCOAL/D.webp",
+              "그레이": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/GRAY/D.webp",
+              "오트밀": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated-poses-v2/looks/OATMEAL/D.webp"
             }
           }
         ]
@@ -7095,7 +7095,7 @@ GR.PRODUCTS = [
         }
       ],
       "measurementUnit": "cm",
-      "colorStory": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated/colorboard-v1.webp"
+      "colorStory": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/generated/colorboard-v1.webp"
     },
     "catalogSizes": [
       {
@@ -7106,7 +7106,7 @@ GR.PRODUCTS = [
         "reason": "Source explicitly names 가슴넓이 and 총기장; FREE/cm owner-confirmed, source numbers unchanged."
       }
     ],
-    "realImage": "https://girlslami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
+    "realImage": "https://girlsrami.com/assets/detail/rm584-saddle-vneck-knit/registration-20261104/angle-000.jpg",
     "smartstore": "https://smartstore.naver.com/girlsrami/products/13852628949",
     "releasedAt": "2026-11-05"
   }

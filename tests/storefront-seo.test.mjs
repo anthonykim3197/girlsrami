@@ -31,7 +31,7 @@ test('the public fallback catalog matches the verified sale products and exclude
     assert.equal(product.storeUrl,sale.storeUrl);
     assert.equal(product.smartstore,sale.storeUrl);
     assert.equal(product.image,sale.realImage);
-    assert.match(product.image,/^https:\/\/girlslami\.com\/assets\/detail\//);
+    assert.match(product.image,/^https:\/\/girlsrami\.com\/assets\/detail\//);
   }
   assert.doesNotMatch(readFileSync(new URL('data.js',root),'utf8'),/GR-FW26-|wool-cable-regular|cashmere-touch-turtle/);
 });
@@ -39,13 +39,13 @@ test('the public fallback catalog matches the verified sale products and exclude
 test('only the verified sale catalog has indexable pages and offers',()=>{
   const sitemap=readDist('sitemap.xml');
   assert.equal(manifest.products.length,21+activeNew.length);
-  assert.equal((sitemap.match(/<loc>https:\/\/girlslami\.com\/product-/g)||[]).length,manifest.products.length);
+  assert.equal((sitemap.match(/<loc>https:\/\/girlsrami\.com\/product-/g)||[]).length,manifest.products.length);
   for(const product of manifest.products){
     const path=`product-${product.id}.html`;
     const html=readDist(path);
-    assert.match(sitemap,new RegExp(`<loc>https://girlslami\\.com/${path}</loc>`));
+    assert.match(sitemap,new RegExp(`<loc>https://girlsrami\\.com/${path}</loc>`));
     assert.match(html,new RegExp(`<body data-page="product" data-product-id="${product.id}" class="grsd-page">`));
-    assert.match(html,new RegExp(`<link rel="canonical" href="https://girlslami\\.com/${path}">`));
+    assert.match(html,new RegExp(`<link rel="canonical" href="https://girlsrami\\.com/${path}">`));
     assert.match(html,new RegExp(`<h1>${product.name}</h1>`));
     assert.match(html,new RegExp(`<p class="grsd-price">${Number(product.price).toLocaleString('ko-KR')}<span>원</span></p>`));
     assert.doesNotMatch(html,/name="robots" content="noindex/i);
@@ -53,8 +53,8 @@ test('only the verified sale catalog has indexable pages and offers',()=>{
     assert.ok(raw,`${product.id} Product JSON-LD`);
     const json=JSON.parse(raw);
     assert.equal(json['@type'],'Product');
-    const hero=new URL(details[product.id].cardThumbnail||details[product.id].thumbnail,'https://girlslami.com/').href;
-    const productPhoto=new URL(details[product.id].productPhotos?.[0]?.fullSrc || product.realImage,'https://girlslami.com/').href;
+    const hero=new URL(details[product.id].cardThumbnail||details[product.id].thumbnail,'https://girlsrami.com/').href;
+    const productPhoto=new URL(details[product.id].productPhotos?.[0]?.fullSrc || product.realImage,'https://girlsrami.com/').href;
     assert.deepEqual(json.image,[...new Set([hero,productPhoto])]);
     assert.ok(html.includes(`<meta property="og:image" content="${hero}">`));
     assert.ok(html.includes(details[product.id].lead));
@@ -80,7 +80,7 @@ test('only the verified sale catalog has indexable pages and offers',()=>{
     const html=readDist(path);
     assert.ok(shop.includes(`href="${path}"`));
     assert.ok(!sitemap.includes(path));
-    assert.ok(html.includes(`<link rel="canonical" href="https://girlslami.com/${path}">`));
+    assert.ok(html.includes(`<link rel="canonical" href="https://girlsrami.com/${path}">`));
     assert.ok(html.includes(`<h1>${product.name}</h1>`));
     assert.match(html,/name="robots" content="noindex,follow"/);
     assert.match(html,/<span class="grsd-purchase" aria-disabled="true">판매 예정<\/span>/);
@@ -116,7 +116,7 @@ test('only the verified sale catalog has indexable pages and offers',()=>{
 test('the generic product shell stays out of search and crawl controls are real files',()=>{
   assert.match(readDist('product.html'),/name="robots" content="noindex,follow"/);
   assert.match(readDist('_headers'),/\/product\.html\n\s+X-Robots-Tag: noindex, follow, noimageindex/);
-  assert.match(readDist('robots.txt'),/^User-agent: \*\nAllow: \/\nSitemap: https:\/\/girlslami\.com\/sitemap\.xml\n$/);
+  assert.match(readDist('robots.txt'),/^User-agent: \*\nAllow: \/\nSitemap: https:\/\/girlsrami\.com\/sitemap\.xml\n$/);
   assert.match(readDist('sitemap.xml'),/^<\?xml version="1\.0" encoding="UTF-8"\?>/);
   assert.match(readDist('404.html'),/name="robots" content="noindex,follow,noimageindex"/);
   assert.match(readDist('404.html'),/href="\/shop"/);
@@ -141,7 +141,7 @@ test('detail media is packaged without private working folders or oversized uplo
   }
   function checkReferences(value){
     if(typeof value==='string'){
-      const relative=value.replace(/^https:\/\/girlslami\.com\//,'');
+      const relative=value.replace(/^https:\/\/girlsrami\.com\//,'');
       if(relative.startsWith('assets/detail/')) assert.ok(existsSync(new URL(`dist/${relative}`,root)),value);
     }
     else if(value&&typeof value==='object') Object.values(value).forEach(checkReferences);

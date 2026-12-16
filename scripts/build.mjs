@@ -7,7 +7,7 @@ import {privatePhotoData} from './photo-privacy.mjs';
 
 const root=new URL('../',import.meta.url);
 const out=new URL('../dist/',import.meta.url);
-const siteUrl='https://girlslami.com/';
+const siteUrl='https://girlsrami.com/';
 const seo=JSON.parse(await readFile(new URL('seo-products.json',root),'utf8'));
 // Pages Functions bundler cannot parse JSON import attributes; emit a JS module instead.
 await writeFile(new URL('orders/catalog.mjs',root),'// Generated from seo-products.json by scripts/build.mjs. Do not edit by hand.\nexport default '+JSON.stringify({products:seo.products})+';\n');

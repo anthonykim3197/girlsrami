@@ -107,7 +107,7 @@ for(const name of await readdir(root)) {
   if(['story-machine.jpg','story-yarn.jpg','story-hands.jpg'].includes(name)) continue;
   if(draftProductImages.has(name)) continue;
   if(/(?:^|[-_])(?:review|preview)(?:[-_.]|$).*\.html$/i.test(name)) continue;
-  if(/\.(html|css|jpg|png|svg|js|txt|xml)$/.test(name) || ['config.json','_headers','_redirects'].includes(name)) {
+  if(/\.(html|css|jpg|png|svg|js|txt|xml)$/.test(name) || ['config.json','_headers','_redirects','_routes.json'].includes(name)) {
     await copyFile(new URL(name,root),new URL(name,out));
   }
 }

@@ -1,5 +1,5 @@
 import { verify, WebhookVerificationError } from '@portone/server-sdk/webhook';
-import catalog from '../seo-products.json' with { type: 'json' };
+import catalog from './catalog.mjs';
 import { channel, shippingFor } from '../checkout-config.js';
 
 const products = new Map(catalog.products.map((p) => [p.id, p]));

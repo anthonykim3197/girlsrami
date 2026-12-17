@@ -93,10 +93,10 @@ async function reconcile(env, config, id, eventType, lookup) {
 
   const response = await lookup('https://api.portone.io/payments/' + id, {
     headers: { Authorization: 'PortOne ' + env.PORTONE_API_SECRET },
-    redirect: 'error',
+    redirect: 'manual',
     signal: AbortSignal.timeout(8000),
   });
-  if (!response.ok) return reply({ error: 'lookup_failed' }, 502);
+  if (!response.ok) { console.error('portone lookup failed', response.status); return reply({ error: 'lookup_failed' }, 502); }
   const payment = await response.json();
   if (
     payment.id !== id ||
@@ -106,6 +106,7 @@ async function reconcile(env, config, id, eventType, lookup) {
     (payment.status === 'PAID' &&
       (payment.channel?.key !== config.channelKey || payment.method?.type !== 'PaymentMethodCard'))
   ) {
+    console.error('payment mismatch', JSON.stringify({ status: payment.status, storeMatch: payment.storeId === config.storeId, amount: payment.amount?.total, orderTotal: order.total, currency: payment.currency, channelMatch: payment.channel?.key === config.channelKey, methodType: payment.method?.type }));
     return reply({ error: 'payment_mismatch' }, 409);
   }
   const next = { PAID: 'paid', FAILED: 'failed', CANCELLED: 'cancelled' }[payment.status];
@@ -156,7 +157,7 @@ export async function handle(action, request, env, lookup = fetch, config = chan
         ? await verify(env.PORTONE_WEBHOOK_SECRET, raw, Object.fromEntries(request.headers))
         : JSON.parse(raw);
     } catch (error) {
-      if (error instanceof WebhookVerificationError) return reply({ error: 'signature' }, 401);
+      if (error instanceof WebhookVerificationError) { console.error('webhook verify failed', error.reason); return reply({ error: 'signature' }, 401); }
       if (error instanceof SyntaxError) throw new InvalidOrder();
       throw error;
     }
@@ -173,6 +174,7 @@ export async function handle(action, request, env, lookup = fetch, config = chan
     return await reconcile(env, config, data?.paymentId, null, lookup);
   } catch (error) {
     if (error instanceof InvalidOrder) return reply({ error: 'invalid_order' }, 400);
+    console.error('order handler error', action, error?.name, error?.message);
     return reply({ error: 'unavailable' }, 503);
   }
 }

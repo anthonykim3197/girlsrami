@@ -73,6 +73,10 @@ function fixture() {
   const calls = [];
   const lookup = async (url, options) => {
     calls.push([url, options.headers.Authorization]);
+    if (url.endsWith('/cancel')) {
+      payment.status = 'CANCELLED';
+      return Response.json({ cancellation: { status: 'SUCCEEDED' } });
+    }
     return Response.json(payment);
   };
   function send(action, body, headers = {}, bindings = env) {
@@ -198,4 +202,43 @@ test('client status is ignored, READY stays pending and FAILED can be retried', 
   f.payment.status = 'PAID';
   await f.complete();
   assert.equal(f.status(), 'paid');
+});
+
+test('guest lookup requires order number and matching phone, masks personal data', async () => {
+  const f = fixture();
+  await f.create();
+  await f.complete();
+  const wrong = await f.send('lookup', JSON.stringify({ paymentId: f.payment.id, phone: '010-9999-9999' }));
+  assert.equal(wrong.status, 404);
+  assert.deepEqual(await wrong.json(), { error: 'not_found' });
+  const noPhone = await f.send('lookup', JSON.stringify({ paymentId: f.payment.id }));
+  assert.equal(noPhone.status, 404);
+  const res = await f.send('lookup', JSON.stringify({ paymentId: f.payment.id, phone: '+82 10-0000-0000' }));
+  assert.equal(res.status, 200);
+  const order = await res.json();
+  assert.equal(order.status, 'paid');
+  assert.equal(order.cancellable, true);
+  assert.equal(order.total, f.payment.amount.total);
+  assert.equal(order.items[0].quantity, 2);
+  assert.equal(order.customer.phone, '010-****-0000');
+  assert.ok(!JSON.stringify(order).includes('mock@example.invalid'));
+});
+
+test('guest can cancel a paid order once; pending orders are not cancellable', async () => {
+  const f = fixture();
+  await f.create();
+  const pending = await f.send('cancel', JSON.stringify({ paymentId: f.payment.id, phone: data.phone }));
+  assert.equal(pending.status, 409);
+  await f.complete();
+  const wrongPhone = await f.send('cancel', JSON.stringify({ paymentId: f.payment.id, phone: '010-9999-9999' }));
+  assert.equal(wrongPhone.status, 404);
+  assert.equal(f.status(), 'paid');
+  const res = await f.send('cancel', JSON.stringify({ paymentId: f.payment.id, phone: data.phone, reason: '단순 변심' }));
+  assert.equal(res.status, 200);
+  assert.equal((await res.json()).status, 'cancelled');
+  assert.equal(f.status(), 'cancelled');
+  assert.ok(f.calls.some(([url]) => url.endsWith('/cancel')));
+  const again = await f.send('cancel', JSON.stringify({ paymentId: f.payment.id, phone: data.phone }));
+  assert.equal(again.status, 200);
+  assert.equal((await again.json()).alreadyCancelled, true);
 });

@@ -327,18 +327,18 @@
     const activeKey = { home: 'index.html', shop: 'shop.html', story: 'story.html', guide: 'guide.html' }[pageKey];
     const header = `
       <div class="announce">자사몰 주문·배송은 구매 안내에서 확인해 주세요.</div>
-      <div class="member-links wrap"><a href="cart.html">장바구니</a><a data-account-label href="account.html">로그인</a></div>
+      <div class="member-links wrap"><a href="order-lookup.html">주문조회</a><a href="cart.html">장바구니</a><a data-account-label href="account.html">로그인</a></div>
       <div class="header">
         <div class="wrap">
           <a class="logo" href="index.html"><span class="mark">GR</span>걸스라미<small>GIRLSRAMI</small></a>
           <nav class="nav">${nav.map(([h, t]) => `<a href="${h}" class="${h === activeKey ? 'active' : ''}">${t}</a>`).join('')}</nav>
           <div class="header-right">
             <a class="btn btn-light" href="${GR.TALK_URL}" target="_blank" rel="noopener">톡톡 상담</a>
-            <a class="btn btn-primary" href="${GR.STORE_URL}" target="_blank" rel="noopener">스마트스토어</a>
+            <a class="btn btn-primary" href="shop.html">판매 상품</a>
             <button class="menu-btn" aria-label="메뉴 열기" id="menu-btn"><span></span></button>
           </div>
         </div>
-        <div class="mobile-nav" id="mobile-nav">${nav.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}<a href="${GR.STORE_URL}" target="_blank" rel="noopener">스마트스토어에서 구매</a></div>
+        <div class="mobile-nav" id="mobile-nav">${nav.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}<a href="order-lookup.html">주문조회</a></div>
       </div>`;
     const footer = `
       <div class="footer"><div class="wrap">
@@ -349,10 +349,10 @@
           </div>
           <div><h5>SHOP</h5><ul><li><a href="shop.html">판매 상품</a></li><li><a href="${GR.STORE_URL}" target="_blank" rel="noopener">네이버 스마트스토어</a></li></ul></div>
           <div><h5>BRAND</h5><ul><li><a href="story.html">브랜드 이야기</a></li><li><a href="story.html#principles">만드는 원칙</a></li><li><a href="guide.html#size">사이즈 가이드</a></li></ul></div>
-          <div><h5>HELP</h5><ul><li><a href="guide.html#shipping">배송 · 교환 · 반품</a></li><li><a href="guide.html#faq">자주 묻는 질문</a></li><li><a href="${GR.TALK_URL}" target="_blank" rel="noopener">톡톡 상담</a></li></ul></div>
+          <div><h5>HELP</h5><ul><li><a href="order-lookup.html">주문조회 · 취소</a></li><li><a href="guide.html#shipping">배송 · 교환 · 반품</a></li><li><a href="guide.html#faq">자주 묻는 질문</a></li><li><a href="${GR.TALK_URL}" target="_blank" rel="noopener">톡톡 상담</a></li></ul></div>
         </div>
         <div class="legal">상호 대박이할머니 (브랜드 걸스라미) · 대표 신명숙 · 사업자등록번호 213-06-36765 · 통신판매업 신고 제2022-경기광주-2215호<br>사업장 경기도 광주시 초월읍 현산로 119, 201동 3층 303호 (도평우림2단지아파트) · 대표전화 010-9773-8616 · 원산지 국산<br><a href="privacy.html">개인정보 처리 안내</a> · <a href="terms.html">회원 이용약관</a> · <a href="admin.html">걸스라미 관리</a><br>© ${year} GIRLSRAMI. All rights reserved.</div>
-        <div class="disclaimer">스마트스토어 주문 시 판매 옵션·가격·재고·배송 조건은 연결된 스마트스토어 상품 페이지에서 확인해 주세요.${pageKey === 'product' && window.GR_DETAIL ? '' : ' 모델 착용 이미지는 AI로 제작한 스타일링 참고 이미지입니다. 실제 상품의 색상과 핏은 실물 사진과 상품 정보를 함께 확인해 주세요.'}</div>
+        <div class="disclaimer">자사몰 주문의 옵션·가격·배송 조건은 상품 페이지와 주문서에서 확인해 주세요.${pageKey === 'product' && window.GR_DETAIL ? '' : ' 모델 착용 이미지는 AI로 제작한 스타일링 참고 이미지입니다. 실제 상품의 색상과 핏은 실물 사진과 상품 정보를 함께 확인해 주세요.'}</div>
       </div></div>
       <div class="toast" id="toast"></div>`;
     return { header, footer };
@@ -479,7 +479,7 @@
       count.textContent = `${list.length}개 상품`;
       const includesUpcoming = list.some(isUpcomingProduct);
       title.textContent = state.cat === '전체' ? (includesUpcoming ? '판매 상품과 신상품' : '현재 판매 중인 상품') : state.cat;
-      sub.textContent = includesUpcoming ? '판매 중인 상품과 판매 예정인 신상품의 소재와 실측 정보를 확인해 보세요.' : '스마트스토어에서 구매할 수 있는 여성 니트·조끼·가디건입니다. 상품별 소재와 실측 정보를 확인해 보세요.';
+      sub.textContent = includesUpcoming ? '판매 중인 상품과 판매 예정인 신상품의 소재와 실측 정보를 확인해 보세요.' : '지금 구매할 수 있는 여성 니트·조끼·가디건입니다. 상품별 소재와 실측 정보를 확인해 보세요.';
       $$('#cat-chips .chip').forEach(b => b.classList.toggle('active', b.dataset.cat === state.cat));
       reveal();
     }

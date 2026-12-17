@@ -134,6 +134,111 @@ async function reconcile(env, config, id, eventType, lookup) {
   return reply({ paymentId: id, status: current.status, total: current.total });
 }
 
+
+// --- Guest order lookup / cancellation (order number + phone verification) ---
+const lookupAttempts = new Map();
+function rateLimited(request, id) {
+  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+  const key = ip + '|' + id;
+  const now = Date.now();
+  const recent = (lookupAttempts.get(key) || []).filter((t) => now - t < 600000);
+  recent.push(now);
+  lookupAttempts.set(key, recent);
+  if (lookupAttempts.size > 1000) {
+    for (const [k, v] of lookupAttempts) if (now - v[v.length - 1] >= 600000) lookupAttempts.delete(k);
+  }
+  return recent.length > 20;
+}
+const maskName = (name) => (name ? name[0] + '*'.repeat(Math.max(1, name.length - 1)) : '');
+const maskPhone = (digits) => digits.slice(0, 3) + '-****-' + digits.slice(-4);
+const maskAddress = (address) => address.split(' ').slice(0, 2).join(' ') + ' ***';
+
+async function authenticateOrder(env, data, request) {
+  const id = data?.paymentId;
+  if (typeof id !== 'string' || !validId.test(id)) return null;
+  if (rateLimited(request, id)) return 'rate';
+  let digits;
+  try { digits = phone(data?.phone); } catch { return null; }
+  const row = await env.ORDERS.prepare('SELECT * FROM orders WHERE payment_id=?').bind(id).first();
+  if (!row) return null;
+  let customer, shipping, items;
+  try {
+    customer = JSON.parse(row.customer_json);
+    shipping = JSON.parse(row.shipping_json);
+    items = JSON.parse(row.items_json);
+  } catch { return null; }
+  if (digits !== customer.phoneNumber && digits !== shipping.phone) return null;
+  return { row, customer, shipping, items };
+}
+
+function publicOrder({ row, customer, shipping, items }) {
+  return {
+    paymentId: row.payment_id,
+    status: row.status,
+    cancellable: row.status === 'paid',
+    items: items.map(({ name, color, size, quantity, price }) => ({ name, color, size, quantity, price })),
+    subtotal: row.subtotal,
+    shippingFee: row.shipping_fee,
+    total: row.total,
+    orderedAt: row.consent_at,
+    updatedAt: row.updated_at,
+    customer: { name: maskName(customer.fullName), phone: maskPhone(customer.phoneNumber) },
+    shipping: {
+      recipient: maskName(shipping.recipient),
+      phone: maskPhone(shipping.phone),
+      address: maskAddress(shipping.address),
+    },
+  };
+}
+
+const authFail = async () => {
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  return reply({ error: 'not_found' }, 404);
+};
+
+async function lookupOrder(env, data, request) {
+  const auth = await authenticateOrder(env, data, request);
+  if (auth === 'rate') return reply({ error: 'rate_limited' }, 429);
+  if (!auth) return authFail();
+  return reply(publicOrder(auth));
+}
+
+async function cancelOrder(env, data, request, lookup) {
+  const auth = await authenticateOrder(env, data, request);
+  if (auth === 'rate') return reply({ error: 'rate_limited' }, 429);
+  if (!auth) return authFail();
+  const { row } = auth;
+  if (row.status === 'cancelled') return reply({ ...publicOrder(auth), alreadyCancelled: true });
+  if (row.status !== 'paid') return reply({ error: 'not_cancellable', status: row.status }, 409);
+  const reason = field(data?.reason ?? '', 100, true) || '고객 요청';
+  const response = await lookup('https://api.portone.io/payments/' + row.payment_id + '/cancel', {
+    method: 'POST',
+    headers: {
+      Authorization: 'PortOne ' + env.PORTONE_API_SECRET,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ reason, currentCancellableAmount: row.total }),
+    redirect: 'manual',
+    signal: AbortSignal.timeout(10000),
+  });
+  if (!response.ok) {
+    console.error('portone cancel failed', response.status);
+    // A concurrent cancellation (console/webhook) may already have completed.
+    const checkRes = await lookup('https://api.portone.io/payments/' + row.payment_id, {
+      headers: { Authorization: 'PortOne ' + env.PORTONE_API_SECRET },
+      redirect: 'manual',
+      signal: AbortSignal.timeout(8000),
+    }).catch(() => null);
+    const payment = checkRes?.ok ? await checkRes.json().catch(() => null) : null;
+    if (payment?.status !== 'CANCELLED') return reply({ error: 'cancel_failed' }, 502);
+  }
+  await env.ORDERS.prepare(
+    "UPDATE orders SET status='cancelled', updated_at=CURRENT_TIMESTAMP WHERE payment_id=? AND status='paid'",
+  ).bind(row.payment_id).run();
+  const fresh = await env.ORDERS.prepare('SELECT * FROM orders WHERE payment_id=?').bind(row.payment_id).first();
+  return reply(publicOrder({ ...auth, row: fresh }));
+}
+
 export async function handle(action, request, env, lookup = fetch, config = channel) {
   if (request.method !== 'POST') return reply({ error: 'method' }, 405);
   if (
@@ -162,6 +267,8 @@ export async function handle(action, request, env, lookup = fetch, config = chan
       throw error;
     }
     if (action === 'create') return await create(env.ORDERS, data);
+    if (action === 'lookup') return await lookupOrder(env, data, request);
+    if (action === 'cancel') return await cancelOrder(env, data, request, lookup);
     if (webhook) {
       if (
         !['Transaction.Paid', 'Transaction.Failed', 'Transaction.Cancelled'].includes(data?.type) ||

@@ -114,7 +114,7 @@ function checkout() {
           redirectUrl: redirect.href,
           customer: {
             fullName: fields.name.trim(),
-            phoneNumber: fields.phone.replace(/[- ]/g, ''),
+            phoneNumber: fields.phone.replace(/[- ().]/g, '').replace(/^\+?82(0?)(?=1[016789])/, '0'),
             email: fields.email.trim(),
           },
           bypass: { inicis_v2: { acceptmethod: ['noeasypay'], P_RESERVED: ['noeasypay=Y'] } },

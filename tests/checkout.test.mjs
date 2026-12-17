@@ -130,6 +130,14 @@ test('preview has no binding, invalid address or missing consent cannot create o
   assert.equal(f.writes(), 0);
 });
 
+test('international +82 phone numbers are normalized and accepted', async () => {
+  for (const phone of ['+821000000000', '+82 10-0000-0000', '821000000000', '+82 010-0000-0000', '(010) 0000-0000']) {
+    const f = fixture();
+    const res = await f.send('create', JSON.stringify({ ...data, phone, recipientPhone: phone }));
+    assert.equal(res.status, 201, phone);
+  }
+});
+
 test('only signed fresh raw webhooks can reconcile, even if parsed JSON would match', async () => {
   const f = fixture();
   await f.create();

@@ -37,7 +37,10 @@ function field(value, max, optional = false) {
   return value.trim();
 }
 function phone(value) {
-  const digits = field(value, 15).replace(/[- ]/g, '');
+  // Browser autofill may supply the +82 international form; normalize to domestic.
+  const digits = field(value, 20)
+    .replace(/[- ().]/g, '')
+    .replace(/^\+?82(0?)(?=1[016789])/, '0');
   check(/^01[016789]\d{7,8}$/.test(digits));
   return digits;
 }

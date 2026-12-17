@@ -1,4 +1,4 @@
-import { channel, shippingFor } from './checkout-config.js';
+import { channel, shipping, shippingFor } from './checkout-config.js';
 import { clearPaidDraft } from './checkout-cart.js';
 
 const byId = (id) => document.getElementById(id);
@@ -63,7 +63,11 @@ function checkout() {
     });
     const fee = shippingFor(subtotal);
     byId('subtotal').textContent = GR.fmt(subtotal);
-    byId('fee').textContent = GR.fmt(fee);
+    byId('fee').textContent = fee ? GR.fmt(fee) : '무료';
+    byId('free-shipping').textContent =
+      subtotal >= shipping.freeFrom
+        ? '무료배송으로 주문해요.'
+        : `무료배송까지 ${GR.fmt(shipping.freeFrom - subtotal)} 남았어요.`;
     byId('total').textContent = GR.fmt(subtotal + fee);
     pay.textContent = GR.fmt(subtotal + fee) + ' 결제하기';
     return { subtotal, fee };

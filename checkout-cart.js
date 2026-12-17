@@ -1,4 +1,12 @@
+import { shipping } from './checkout-config.js';
+
 const guestKey = 'gr-guest-cart';
+
+export function freeShippingMessage(subtotal) {
+  return subtotal >= shipping.freeFrom
+    ? '무료배송으로 주문해요.'
+    : `무료배송까지 ${GR.fmt(shipping.freeFrom - subtotal)} 남았어요.`;
+}
 const guestItems = () => JSON.parse(localStorage.getItem(guestKey) || '[]');
 
 export function startCheckout(items, source) {
@@ -40,6 +48,15 @@ export function orderButton(root, items, source) {
     }
   };
   root.prepend(button);
+  const prices = items.map((item) => GR.byId?.(item.id)?.price);
+  if (prices.every((price) => Number.isFinite(price))) {
+    const note = document.createElement('p');
+    note.className = 'notice';
+    note.textContent = freeShippingMessage(
+      items.reduce((sum, item, i) => sum + prices[i] * item.quantity, 0),
+    );
+    button.after(note);
+  }
 }
 
 export function guestCart(root, products) {

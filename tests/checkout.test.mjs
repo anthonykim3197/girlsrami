@@ -24,7 +24,7 @@ const data = {
 };
 
 test('catalog prices override submitted prices, including the free shipping boundary', () => {
-  assert.deepEqual([49999, 50000, 50001].map(shippingFor), [3000, 0, 0]);
+  assert.deepEqual([29999, 30000, 30001].map(shippingFor), [3000, 0, 0]);
   assert.equal(quote([line]).total, p.price * 2 + 3000);
   assert.equal(quote([{ ...line, quantity: 4 }]).total, p.price * 4);
   for (const bad of [

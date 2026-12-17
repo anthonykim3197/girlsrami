@@ -326,7 +326,7 @@
     const nav = [['index.html', '홈'], ['shop.html', '판매 상품'], ['story.html', '브랜드 이야기'], ['guide.html', '구매 안내']];
     const activeKey = { home: 'index.html', shop: 'shop.html', story: 'story.html', guide: 'guide.html' }[pageKey];
     const header = `
-      <div class="announce">자사몰 주문·배송은 구매 안내에서 확인해 주세요.</div>
+      <div class="announce">3만원 이상 무료배송 · 자사몰 주문·배송은 구매 안내에서 확인해 주세요.</div>
       <div class="member-links wrap"><a href="order-lookup.html">주문조회</a><a href="cart.html">장바구니</a><a data-account-label href="account.html">로그인</a></div>
       <div class="header">
         <div class="wrap">
